@@ -1,0 +1,1 @@
+{"name":"calendar-remark","installCommand":"pnpm install","buildCommand":"pnpm build","assets":{"directory":"./dist","notFoundStrategy":"singlePageApplication"}}
