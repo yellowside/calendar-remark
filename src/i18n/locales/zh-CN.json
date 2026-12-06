@@ -113,9 +113,9 @@
     "headerPlaceholder": "例如：节假日安排",
     "showFooter": "显示底部",
     "footerContent": "底部内容",
-    "footerPlaceholder": "例如：Calendar Remark",
+    "footerPlaceholder": "例如：日历备注",
     "defaultHeader": "节假日安排",
-    "defaultFooter": "Calendar Remark",
+    "defaultFooter": "日历备注",
     "customization": "定制化"
   },
   "settings": {
