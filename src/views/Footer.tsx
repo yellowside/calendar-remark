@@ -154,22 +154,15 @@ export const Footer = () => {
         <span className='absolute text-nowrap animate-slide-up will-change-transform [animation-delay:calc(var(--slide-duration)/2)] translate-y-full opacity-0'>
           {' '}
           <a
-            href='https://misidao.cn'
+            href='https://rili.misidao.cn'
             target='_blank'
             className='bg-gradient-to-r from-[#e68765] to-[#f0b7a3] bg-clip-text text-transparent font-bold'
           >
-          米思岛
+          米思日历
           </a>
         </span>
       </div>
       <div className='flex gap-4 px-4 py-1 rounded-full bg-slate-100 dark:bg-black/40'>
-        <a
-          href='https://www.bingdou.com.cn'
-          target='_blank'
-          className='flex justify-center items-center rounded-lg border border-transparent transition-all duration-200 cursor-pointer size-6 md:size-8 group hover:bg-white hover:border-slate-500 dark:hover:bg-zinc-600'
-        >
-          <Github className='size-4 md:size-6 dark:stroke-zinc-400' />
-        </a>
         <LayoutToggle />
         <ThemeToggle />
         <SettingButton />
