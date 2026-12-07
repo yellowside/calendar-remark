@@ -113,9 +113,9 @@
     "headerPlaceholder": "e.g.: Holiday Schedule",
     "showFooter": "Show Footer",
     "footerContent": "Footer Content",
-    "footerPlaceholder": "e.g.: Calendar Remark",
+    "footerPlaceholder": "e.g.: Calendar",
     "defaultHeader": "Holiday Schedule",
-    "defaultFooter": "Calendar Remark",
+    "defaultFooter": "Calendar",
     "customization": "Customization"
   },
   "settings": {
